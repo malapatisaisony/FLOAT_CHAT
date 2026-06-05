@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(python:*)",
+      "Bash(venv/Scripts/activate:*)",
+      "Bash(pip install:*)",
+      "Bash(venvScripts:*)",
+      "Bash(npm run dev:*)",
+      "Bash(find:*)",
+      "Bash(PYTHONPATH=src python src/main.py)",
+      "Bash(tasklist:*)",
+      "Bash(PYTHONPATH=src python src/app.py)",
+      "Bash(curl:*)",
+      "Bash(.venvScriptsactivate)",
+      "WebFetch(domain:downloads.psl.noaa.gov)",
+      "Bash(taskkill:*)",
+      "Bash(cd:*)",
+      "Bash(netstat:*)",
+      "Bash(powershell:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
